@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Tiendita Creativa | </title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+
+    <!-- JavaScript principal -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand" href="#inicio">
+                    La Tiendita Creativa
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Nosotros</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#categorias">Categorías</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#productos">Productos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+
+                    <button id="botonCarrito" class="btn ms-lg-3">
+                        🛒 Carrito (<span id="contadorCarrito">0</span>)
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- INICIO -->
+    <main>
+
+        <section id="inicio" class="inicio">
+
+            <div class="container">
+
+                <div class="contenido-inicio">
+
+                    <p class="subtitulo">
+                        CREATIVIDAD EN CADA DETALLE
+                    </p>
+
+                    <h1>
+                        Pequeños detalles,
+                        grandes momentos.
+                    </h1>
+
+                    <p>
+                        Descubre productos únicos hechos a mano
+                        con dedicación, creatividad y mucho cariño.
+                    </p>
+
+                    <a href="#productos" class="btn boton-principal">
+                        Explorar productos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="nosotros">
+
+            <div class="container">
+
+                <h2>Un poquito sobre nosotros</h2>
+
+                <p>
+                    En La Tiendita Creativa creemos que cada detalle
+                    tiene algo especial. Somos un pequeño emprendimiento
+                    dedicado a crear productos artesanales que combinan
+                    creatividad, dedicación y originalidad.
+                </p>
+
+                <p>
+                    Cada producto está elaborado con cuidado,
+                    buscando ofrecer algo diferente y especial
+                    para nuestros clientes.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+        <section id="categorias" class="categorias">
+
+            <div class="container">
+
+                <h2>Nuestras categorías</h2>
+
+                <p>Encuentra algo especial para ti.</p>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card categoria-card">
+                            <div class="card-body">
+                                <h3>Decoración</h3>
+                                <p>
+                                    Velas, macetas y detalles
+                                    para darle vida a tus espacios.
+                                </p>
+                                <a href="#productos">Ver productos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card categoria-card">
+                            <div class="card-body">
+                                <h3>Papelería</h3>
+                                <p>
+                                    Libretas, agendas y artículos
+                                    para organizar tus ideas.
+                                </p>
+                                <a href="#productos">Ver productos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card categoria-card">
+                            <div class="card-body">
+                                <h3>Accesorios</h3>
+                                <p>
+                                    Bolsas y accesorios
+                                    con diseños originales.
+                                </p>
+                                <a href="#productos">Ver productos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTOS -->
+        <section id="productos" class="productos">
+
+            <div class="container">
+
+                <h2>Nuestros productos</h2>
+
+                <p>
+                    Conoce nuestras creaciones hechas con dedicación.
+                </p>
+
+                <!-- BUSCADOR Y FILTROS -->
+                <div class="filtros">
+
+                    <input
+                        type="search"
+                        id="buscador"
+                        class="form-control"
+                        placeholder="Buscar un producto..."
+                    >
+
+                    <select id="filtroCategoria" class="form-select">
+                        <option value="todos">Todas las categorías</option>
+                        <option value="decoracion">Decoración</option>
+                        <option value="papeleria">Papelería</option>
+                        <option value="accesorios">Accesorios</option>
+                    </select>
+
+                </div>
+
+
+                <!-- GALERÍA DE PRODUCTOS -->
+                
+<div class="row g-4" id="galeriaProductos">
+
+    <!-- ================= DECORACIÓN ================= -->
+
+    <div class="col-md-4 producto" data-nombre="Vela aromática" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600" alt="Vela aromática">
+            </div>
+            <div class="card-body">
+                <h3>Vela aromática</h3>
+                <p>Vela decorativa con un aroma agradable para tu hogar.</p>
+                <span class="precio">$120.00</span>
+                <button class="btn agregar-carrito" data-nombre="Vela aromática" data-precio="120">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Maceta artesanal" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600" alt="Maceta artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Maceta artesanal</h3>
+                <p>Maceta decorativa para darle vida a tus espacios.</p>
+                <span class="precio">$180.00</span>
+                <button class="btn agregar-carrito" data-nombre="Maceta artesanal" data-precio="180">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Cuadro decorativo" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600" alt="Cuadro decorativo">
+            </div>
+            <div class="card-body">
+                <h3>Cuadro decorativo</h3>
+                <p>Pequeña obra decorativa hecha con mucho detalle.</p>
+                <span class="precio">$220.00</span>
+                <button class="btn agregar-carrito" data-nombre="Cuadro decorativo" data-precio="220">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Porta velas" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?w=600" alt="Porta velas">
+            </div>
+            <div class="card-body">
+                <h3>Porta velas</h3>
+                <p>Accesorio decorativo para colocar tus velas favoritas.</p>
+                <span class="precio">$95.00</span>
+                <button class="btn agregar-carrito" data-nombre="Porta velas" data-precio="95">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Florero artesanal" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600" alt="Florero artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Florero artesanal</h3>
+                <p>Florero para decorar mesas y rincones especiales.</p>
+                <span class="precio">$160.00</span>
+                <button class="btn agregar-carrito" data-nombre="Florero artesanal" data-precio="160">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Letrero de madera" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600" alt="Letrero decorativo">
+            </div>
+            <div class="card-body">
+                <h3>Letrero de madera</h3>
+                <p>Decoración con frases para personalizar tus espacios.</p>
+                <span class="precio">$140.00</span>
+                <button class="btn agregar-carrito" data-nombre="Letrero de madera" data-precio="140">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Mini jardín decorativo" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=600" alt="Mini jardín">
+            </div>
+            <div class="card-body">
+                <h3>Mini jardín decorativo</h3>
+                <p>Un pequeño detalle natural para tu escritorio.</p>
+                <span class="precio">$200.00</span>
+                <button class="btn agregar-carrito" data-nombre="Mini jardín decorativo" data-precio="200">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Adorno de cerámica" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600" alt="Adorno de cerámica">
+            </div>
+            <div class="card-body">
+                <h3>Adorno de cerámica</h3>
+                <p>Figura artesanal para decorar cualquier habitación.</p>
+                <span class="precio">$130.00</span>
+                <button class="btn agregar-carrito" data-nombre="Adorno de cerámica" data-precio="130">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Guirnalda decorativa" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600" alt="Guirnalda decorativa">
+            </div>
+            <div class="card-body">
+                <h3>Guirnalda decorativa</h3>
+                <p>Adorno para darle un toque especial a tus paredes.</p>
+                <span class="precio">$110.00</span>
+                <button class="btn agregar-carrito" data-nombre="Guirnalda decorativa" data-precio="110">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Cojín decorativo" data-categoria="decoracion">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600" alt="Cojín decorativo">
+            </div>
+            <div class="card-body">
+                <h3>Cojín decorativo</h3>
+                <p>Cojín artesanal para darle comodidad a tu hogar.</p>
+                <span class="precio">$190.00</span>
+                <button class="btn agregar-carrito" data-nombre="Cojín decorativo" data-precio="190">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= PAPELERÍA ================= -->
+
+    <div class="col-md-4 producto" data-nombre="Libreta decorada" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600" alt="Libreta decorada">
+            </div>
+            <div class="card-body">
+                <h3>Libreta decorada</h3>
+                <p>Libreta con diseño especial para tus apuntes e ideas.</p>
+                <span class="precio">$95.00</span>
+                <button class="btn agregar-carrito" data-nombre="Libreta decorada" data-precio="95">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Separadores de libros" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://th.bing.com/th/id/OPHS.nu1YrIIDRPnyjA474C474?w=212&h=212&c=17&dpr=1.3&pid=21.1" alt="Separadores de libros">
+            </div>
+            <div class="card-body">
+                <h3>Separadores de libros</h3>
+                <p>Separadores decorados para marcar tus lecturas.</p>
+                <span class="precio">$35.00</span>
+                <button class="btn agregar-carrito" data-nombre="Separadores de libros" data-precio="35">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Paquete de stickers" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.g77W0R0wk6EsuxP_k5TYLgHaHa?r=0&w=1920&h=1920&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Stickers">
+            </div>
+            <div class="card-body">
+                <h3>Paquete de stickers</h3>
+                <p>Calcomanías decorativas para personalizar tus cosas.</p>
+                <span class="precio">$45.00</span>
+                <button class="btn agregar-carrito" data-nombre="Paquete de stickers" data-precio="45">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Tarjetas de felicitación" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://i.etsystatic.com/33659383/r/il/6d58ce/4079672869/il_fullxfull.4079672869_tkhq.jpg" alt="Tarjetas de felicitación">
+            </div>
+            <div class="card-body">
+                <h3>Tarjetas de felicitación</h3>
+                <p>Tarjetas hechas a mano para ocasiones especiales.</p>
+                <span class="precio">$50.00</span>
+                <button class="btn agregar-carrito" data-nombre="Tarjetas de felicitación" data-precio="50">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Agenda personalizada" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=600" alt="Agenda personalizada">
+            </div>
+            <div class="card-body">
+                <h3>Agenda personalizada</h3>
+                <p>Agenda para organizar tus actividades y pendientes.</p>
+                <span class="precio">$180.00</span>
+                <button class="btn agregar-carrito" data-nombre="Agenda personalizada" data-precio="180">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Set de notas adhesivas" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://m.media-amazon.com/images/I/61fqQaqCoVL._AC_SX522_.jpg" alt="Notas adhesivas">
+            </div>
+            <div class="card-body">
+                <h3>Set de notas adhesivas</h3>
+                <p>Notas de colores para recordatorios y apuntes.</p>
+                <span class="precio">$60.00</span>
+                <button class="btn agregar-carrito" data-nombre="Set de notas adhesivas" data-precio="60">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Kit de escritura" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://m.media-amazon.com/images/I/81Tc-89KtvL._AC_SX522_.jpg" alt="Kit de escritura">
+            </div>
+            <div class="card-body">
+                <h3>Kit de escritura</h3>
+                <p>Conjunto de artículos para escribir y crear.</p>
+                <span class="precio">$125.00</span>
+                <button class="btn agregar-carrito" data-nombre="Kit de escritura" data-precio="125">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Sobre decorado" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?w=600" alt="Sobre decorado">
+            </div>
+            <div class="card-body">
+                <h3>Sobre decorado</h3>
+                <p>Sobres con detalles artesanales para tus cartas.</p>
+                <span class="precio">$30.00</span>
+                <button class="btn agregar-carrito" data-nombre="Sobre decorado" data-precio="30">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Cuaderno de dibujo" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://m.media-amazon.com/images/I/714eL8DzqmL._AC_SX679_.jpg" alt="Cuaderno de dibujo">
+            </div>
+            <div class="card-body">
+                <h3>Cuaderno de dibujo</h3>
+                <p>Cuaderno para realizar dibujos y bocetos.</p>
+                <span class="precio">$115.00</span>
+                <button class="btn agregar-carrito" data-nombre="Cuaderno de dibujo" data-precio="115">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Papel decorativo" data-categoria="papeleria">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600" alt="Papel decorativo">
+            </div>
+            <div class="card-body">
+                <h3>Papel decorativo</h3>
+                <p>Hojas con diseños para manualidades y regalos.</p>
+                <span class="precio">$40.00</span>
+                <button class="btn agregar-carrito" data-nombre="Papel decorativo" data-precio="40">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= ACCESORIOS ================= -->
+
+    <div class="col-md-4 producto" data-nombre="Bolsa tote bag" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600" alt="Bolsa tote bag">
+            </div>
+            <div class="card-body">
+                <h3>Bolsa tote bag</h3>
+                <p>Bolsa reutilizable con un diseño sencillo y bonito.</p>
+                <span class="precio">$150.00</span>
+                <button class="btn agregar-carrito" data-nombre="Bolsa tote bag" data-precio="150">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Pulsera artesanal" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600" alt="Pulsera artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Pulsera artesanal</h3>
+                <p>Pulsera hecha a mano con detalles decorativos.</p>
+                <span class="precio">$65.00</span>
+                <button class="btn agregar-carrito" data-nombre="Pulsera artesanal" data-precio="65">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Collar hecho a mano" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600" alt="Collar artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Collar hecho a mano</h3>
+                <p>Collar con detalles delicados para complementar tu estilo.</p>
+                <span class="precio">$120.00</span>
+                <button class="btn agregar-carrito" data-nombre="Collar hecho a mano" data-precio="120">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Aretes artesanales" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600" alt="Aretes artesanales">
+            </div>
+            <div class="card-body">
+                <h3>Aretes artesanales</h3>
+                <p>Aretes decorativos para darle un toque especial a tu outfit.</p>
+                <span class="precio">$85.00</span>
+                <button class="btn agregar-carrito" data-nombre="Aretes artesanales" data-precio="85">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Llavero personalizado" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://www.bing.com/th?id=OPHS.UHlHGK5gDC%2bkHw474C474&o=5&pid=21.1&w=128&h=148&qlt=100&dpr=1.3&o=2&bw=6&bc=FFFFFF" alt="Llavero personalizado">
+            </div>
+            <div class="card-body">
+                <h3>Llavero personalizado</h3>
+                <p>Llavero con detalles especiales para tus llaves.</p>
+                <span class="precio">$55.00</span>
+                <button class="btn agregar-carrito" data-nombre="Llavero personalizado" data-precio="55">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Diadema decorada" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="data:image/webp;base64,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" alt="Diadema decorada">
+            </div>
+            <div class="card-body">
+                <h3>Diadema decorada</h3>
+                <p>Accesorio para el cabello con detalles artesanales.</p>
+                <span class="precio">$75.00</span>
+                <button class="btn agregar-carrito" data-nombre="Diadema decorada" data-precio="75">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Monedero artesanal" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=600" alt="Monedero artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Monedero artesanal</h3>
+                <p>Monedero pequeño para guardar tus monedas y tarjetas.</p>
+                <span class="precio">$100.00</span>
+                <button class="btn agregar-carrito" data-nombre="Monedero artesanal" data-precio="100">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Pin decorativo" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://th.bing.com/th/id/OIP.QXnTmmWouk8Shm_G-QupCgHaHa?w=183&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Pin decorativo">
+            </div>
+            <div class="card-body">
+                <h3>Pin decorativo</h3>
+                <p>Pequeño accesorio para decorar mochilas y prendas.</p>
+                <span class="precio">$40.00</span>
+                <button class="btn agregar-carrito" data-nombre="Pin decorativo" data-precio="40">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Estuche de tela" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600" alt="Estuche de tela">
+            </div>
+            <div class="card-body">
+                <h3>Estuche de tela</h3>
+                <p>Estuche práctico para guardar tus accesorios pequeños.</p>
+                <span class="precio">$90.00</span>
+                <button class="btn agregar-carrito" data-nombre="Estuche de tela" data-precio="90">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 producto" data-nombre="Tobillera artesanal" data-categoria="accesorios">
+        <div class="producto-card card h-100">
+            <div class="imagen-producto">
+                <img src="https://th.bing.com/th/id/OIP.oActSNnwqRiRJUfHhtl31gHaHa?w=177&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tobillera artesanal">
+            </div>
+            <div class="card-body">
+                <h3>Tobillera artesanal</h3>
+                <p>Accesorio elaborado a mano con pequeños detalles.</p>
+                <span class="precio">$70.00</span>
+                <button class="btn agregar-carrito" data-nombre="Tobillera artesanal" data-precio="70">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contacto">
+
+            <div class="container">
+
+                <h2>¡Nos encantaría conocerte!</h2>
+
+                <p>
+                    Si tienes alguna duda o quieres más información
+                    sobre nuestros productos, escríbenos.
+                </p>
+
+                <form id="formularioContacto">
+
+                    <div class="mb-3">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre"
+                            class="form-control"
+                            placeholder="Escribe tu nombre"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo"
+                            class="form-control"
+                            placeholder="ejemplo@correo.com"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje"
+                            class="form-control"
+                            rows="4"
+                            placeholder="Escribe tu mensaje..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn boton-principal">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <h3>La Tiendita Creativa</h3>
+
+            <p>
+                Hecho a mano, creado con el corazón.
+            </p>
+
+            <div class="redes-sociales">
+
+                <a href="#" aria-label="Instagram">Instagram</a>
+
+                <a href="#" aria-label="Facebook">Facebook</a>
+
+                <a href="#" aria-label="Pinterest">Pinterest</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 La Tiendita Creativa.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOTÓN PARA REGRESAR ARRIBA -->
+    <button id="volverArriba" class="volver-arriba"
+        aria-label="Volver arriba">
+        ↑
+    </button>
+
+
+</body>
+</html>
